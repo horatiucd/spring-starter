@@ -29,7 +29,7 @@ Always favor clarity, clean code and the below principles:
 
 ## Classes and records
 
-- Use constructor injection for dependencies. Never use field injection (`@Autowired` on a field). Constructor parameters should be `final`.
+- Use constructor injection for dependencies. Never use field injection (`@Autowired` on a field).
 - Prefer `record` for DTOs, request/response payloads, and other immutable value holders.
 - Favor immutability generally: `final` fields, no setters on domain objects, defensive copies for mutable collections passed in or out.
 - Avoid Lombok. Plain Java (records, explicit constructors) is preferred over annotation-generated boilerplate.
